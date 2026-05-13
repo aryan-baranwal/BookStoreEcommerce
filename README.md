@@ -290,6 +290,6 @@ spring.config.import=optional:configserver:http://localhost:8888
 
 # 👨‍💻 Author
 
-**Akhil Puri**
+**Aryan Baranwal**
 
 ---
